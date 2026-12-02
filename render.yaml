@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: ghidra-mcp-docker
+    runtime: docker
+    plan: free
+    autoDeploy: true
+    envVars:
+      - key: PORT
+        value: 8787
