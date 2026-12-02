@@ -1,0 +1,9 @@
+{
+  "name": "ghidra-mcp-docker",
+  "source_repo": "https://github.com/alisyyed/ghidra-mcp-omni-cloud",
+  "dockerfile": "Dockerfile",
+  "port": 8787,
+  "plan": "free_no_card_512mb",
+  "health_path": "/mcp",
+  "cloudflare_front_door": "https://ghidra-mcp-forever.forested-lung.workers.dev/mcp"
+}
